@@ -1,0 +1,61 @@
+# Documentation Files (Keep locally, don't push to GitHub)
+START_HERE.md
+README_PHASE3.md
+PHASE2_DESIGN_NOTES.md
+PHASE3_COMPLETE.md
+PHASE3_KAFKA_GUIDE.md
+PHASE3_INTERVIEW_NOTES.md
+PHASE3_QUICK_REFERENCE.md
+PHASE3_VALIDATION_CHECKLIST.md
+PHASE3_DELIVERABLES.md
+DOCUMENTATION_INDEX.md
+DOCKER_SETUP_COMPLETE.md
+COMPLETION_CERTIFICATE.md
+FINAL_SUMMARY.txt
+00_READ_ME_FIRST.txt
+SETUP_PHASE2.md
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+myenv/
+myenv_clean/
+*.egg-info/
+dist/
+build/
+
+# Database & Migrations
+*.db
+*.sqlite
+*.sqlite3
+alembic/versions/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
